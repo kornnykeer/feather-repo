@@ -1,0 +1,179 @@
+{
+  "name": "EV Private Feed (UDID-Locked)",
+  "identifier": "co.evonexus.feather.repo",
+  "subtitle": "EV Nexus, EV Ultra & PlateLens Private Feed",
+  "description": "คลังอัปเดตส่วนตัวเฉพาะเครื่องที่ลงทะเบียน UDID เท่านั้น (Single-Device Hardware Lock)",
+  "iconURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/evo_nexus.png",
+  "headerURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/evo_nexus.png",
+  "website": "https://localhost",
+  "tintColor": "#38BDF8",
+  "featuredApps": [
+    "co.evonexus.app.evoNexus",
+    "co.evonexus.app.evoNexusUltra",
+    "co.platelens.app.ios",
+    "co.autopulse.app.autopulse"
+  ],
+  "apps": [
+    {
+      "name": "EV Nexus",
+      "bundleIdentifier": "co.evonexus.app.evoNexus",
+      "developerName": "EV Core",
+      "subtitle": "[Build 95] Multi-Protocol Electronic Throttle Controller (Gen 1 & Gen 2 Pro)",
+      "localizedDescription": "EV Nexus — แอปควบคุมกล่องคันเร่งไฟฟ้าอัจฉริยะ (Gen 1 MCU MAX, Gen 2 Pro และ Multi-Protocol HAL) พร้อม Daylight/Night Liquid Glass UI และระบบความปลอดภัยระดับยานยนต์",
+      "iconURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/evo_nexus.png?v=708f666b",
+      "tintColor": "#38BDF8",
+      "category": "utilities",
+      "version": "1.1.0+95",
+      "buildVersion": "95",
+      "versionDate": "2026-12-11T10:41:58Z",
+      "versionDescription": "v1.1.0+95 — อัปเดต v1.1.0+86: แก้ไขหน้า Geo-Preset (Location-Based Switching), AI Co-Pilot และ OBD-II ให้รีเฟรชชื่อโซนและข้อความสถานะตามภาษา ไทย/English แบบไดนามิกทันทีแม้เคยบันทึกข้อมูลภาษาไทยไว้แล้ว",
+      "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/EVO_Nexus.ipa",
+      "size": 9528888,
+      "sha256": "e0a5c335a8829c03919009200299273a0396d092773349044c83373ba68d5bd3",
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.0+95",
+          "buildVersion": "95",
+          "date": "2026-12-11T10:41:58Z",
+          "localizedDescription": "v1.1.0+95 — อัปเดต v1.1.0+86: แก้ไขหน้า Geo-Preset (Location-Based Switching), AI Co-Pilot และ OBD-II ให้รีเฟรชชื่อโซนและข้อความสถานะตามภาษา ไทย/English แบบไดนามิกทันทีแม้เคยบันทึกข้อมูลภาษาไทยไว้แล้ว",
+          "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/EVO_Nexus.ipa",
+          "size": 9528888,
+          "sha256": "e0a5c335a8829c03919009200299273a0396d092773349044c83373ba68d5bd3",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "aps-environment"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "เชื่อมต่อกล่องคันเร่งไฟฟ้าและฮาร์ดแวร์เสริมผ่าน Bluetooth BLE",
+          "NSLocationWhenInUseUsageDescription": "คำนวณความเร็ว GPS และสลับโหมด Geo-Preset แบบเรียลไทม์บนอุปกรณ์"
+        }
+      }
+    },
+    {
+      "name": "EV Ultra",
+      "bundleIdentifier": "co.evonexus.app.evoNexusUltra",
+      "developerName": "EV Core",
+      "subtitle": "[Build 95 • FW v1.1.0+2] Common-Rail FRP Boost (Lv.0–25) & Throttle Controller",
+      "localizedDescription": "EV Ultra — แอปควบคุมกล่องคันเร่งไฟฟ้าพร้อมระบบดันรางคอมมอนเรลอัจฉริยะ (Common-Rail FRP Boost Lv.0–25, S1–S3 Slots, MAP CUT, WCAL) และ Wireless Smart FRP BLE Pod",
+      "iconURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/evo_ultra.png?v=2fda7c45",
+      "tintColor": "#F59E0B",
+      "category": "utilities",
+      "version": "1.1.0+95",
+      "buildVersion": "95",
+      "versionDate": "2026-12-11T10:41:58Z",
+      "versionDescription": "v1.1.0+95 • FW v1.1.0+2 — อัปเดต v1.1.0+86: แก้ไขหน้า Geo-Preset (Location-Based Switching), AI Co-Pilot และ OBD-II ให้รีเฟรชชื่อโซนและข้อความสถานะตามภาษา ไทย/English แบบไดนามิกทันทีแม้เคยบันทึกข้อมูลภาษาไทยไว้แล้ว",
+      "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/EVO_Nexus_Ultra.ipa",
+      "size": 9645287,
+      "sha256": "fb1a98fe87c498abf72b1960beb6f1a2db26aa37efa85366cb5f5479528ebfb9",
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.0+95",
+          "buildVersion": "95",
+          "date": "2026-12-11T10:41:58Z",
+          "localizedDescription": "v1.1.0+95 • FW v1.1.0+2 — อัปเดต v1.1.0+86: แก้ไขหน้า Geo-Preset (Location-Based Switching), AI Co-Pilot และ OBD-II ให้รีเฟรชชื่อโซนและข้อความสถานะตามภาษา ไทย/English แบบไดนามิกทันทีแม้เคยบันทึกข้อมูลภาษาไทยไว้แล้ว",
+          "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/EVO_Nexus_Ultra.ipa",
+          "size": 9645287,
+          "sha256": "fb1a98fe87c498abf72b1960beb6f1a2db26aa37efa85366cb5f5479528ebfb9",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "aps-environment"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "เชื่อมต่อกล่องคันเร่งไฟฟ้าและฮาร์ดแวร์เสริมผ่าน Bluetooth BLE",
+          "NSLocationWhenInUseUsageDescription": "คำนวณความเร็ว GPS และสลับโหมด Geo-Preset แบบเรียลไทม์บนอุปกรณ์"
+        }
+      }
+    },
+    {
+      "name": "PlateLens",
+      "bundleIdentifier": "co.platelens.app.ios",
+      "developerName": "EV Core",
+      "subtitle": "[Build 140] AI Dashcam License Plate Reader (Day, Dusk & Night)",
+      "localizedDescription": "PlateLens iOS — ระบบตรวจจับและอ่านป้ายทะเบียนรถยนต์ภาษาไทยจากวิดีโอกล้องหน้ารถ รองรับโหมดกลางวัน พลบค่ำ และกลางคืน (Dual-Exposure Shadow Lift & Glare Bracketing)",
+      "iconURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/platelens.png?v=057a1703",
+      "tintColor": "#10B981",
+      "category": "utilities",
+      "version": "1.4.0+140",
+      "buildVersion": "140",
+      "versionDate": "2026-12-11T10:41:58Z",
+      "versionDescription": "v1.4.0+140 — อัปเกรด v1.1.0: รองรับครบ 77 จังหวัดทั่วไทย, โหมดกล้องสด Live AR แนวนอน + ซูมเลนส์ 1x/2x/3x, จุดมาร์กเหตุการณ์บน Timeline, ระบบแจ้งเตือนป้ายเป้าหมาย (Watchlist) และส่งออกรายงาน CSV",
+      "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/PlateLens_iOS.ipa",
+      "size": 1412859,
+      "sha256": "e7ba4e4a57e34b472205be89630fc5019e70da16e49c5b797ea5c0146b46ab8a",
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.4.0+140",
+          "buildVersion": "140",
+          "date": "2026-12-11T10:41:58Z",
+          "localizedDescription": "v1.4.0+140 — อัปเกรด v1.1.0: รองรับครบ 77 จังหวัดทั่วไทย, โหมดกล้องสด Live AR แนวนอน + ซูมเลนส์ 1x/2x/3x, จุดมาร์กเหตุการณ์บน Timeline, ระบบแจ้งเตือนป้ายเป้าหมาย (Watchlist) และส่งออกรายงาน CSV",
+          "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/PlateLens_iOS.ipa",
+          "size": 1412859,
+          "sha256": "e7ba4e4a57e34b472205be89630fc5019e70da16e49c5b797ea5c0146b46ab8a",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "aps-environment"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "เชื่อมต่อกล่องคันเร่งไฟฟ้าและฮาร์ดแวร์เสริมผ่าน Bluetooth BLE",
+          "NSLocationWhenInUseUsageDescription": "คำนวณความเร็ว GPS และสลับโหมด Geo-Preset แบบเรียลไทม์บนอุปกรณ์"
+        }
+      }
+    },
+    {
+      "name": "Auto Pulse",
+      "bundleIdentifier": "co.autopulse.app.autopulse",
+      "developerName": "EV Core",
+      "subtitle": "[Build 4] AI Automotive Acoustic Spectrum Diagnostics (2-Tier ฿0)",
+      "localizedDescription": "Auto Pulse — แอปวิเคราะห์สเปกตรัมเสียงรถยนต์ทั้งภายในและภายนอกรถ 3 ย่านความถี่ (Low/Mid/High) พร้อมระบบวิเคราะห์ 2 ชั้น (Offline Rule ฟรี ฿0 + แชร์ไฟล์เสียงและ Prompt เข้าแอป AI Subscription / Gemini API)",
+      "iconURL": "https://raw.githubusercontent.com/kornnykeer/feather-repo/main/icons/autopulse_v3.png?v=f1243b37",
+      "tintColor": "#38BDF8",
+      "category": "utilities",
+      "version": "1.0.0+4",
+      "buildVersion": "4",
+      "versionDate": "2026-12-11T10:41:58Z",
+      "versionDescription": "v1.0.0+4 — อัปเดต v1.0.0+4: แก้ปัญหาอัดเสียงซ้ำหลังสลับแอป AI + เพิ่มปุ่มบันทึกเสียงลง Files/Downloads พร้อมคัดลอก Prompt สำหรับส่งเข้าแชตเดิม",
+      "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/AutoPulse_iOS.ipa",
+      "size": 8714095,
+      "sha256": "03143e40aa0178bb6d9d35f205c309c78b7d9adfb2e82088cef78825fa9c2446",
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.0+4",
+          "buildVersion": "4",
+          "date": "2026-12-11T10:41:58Z",
+          "localizedDescription": "v1.0.0+4 — อัปเดต v1.0.0+4: แก้ปัญหาอัดเสียงซ้ำหลังสลับแอป AI + เพิ่มปุ่มบันทึกเสียงลง Files/Downloads พร้อมคัดลอก Prompt สำหรับส่งเข้าแชตเดิม",
+          "downloadURL": "https://github.com/kornnykeer/feather-repo/releases/download/latest/AutoPulse_iOS.ipa",
+          "size": 8714095,
+          "sha256": "03143e40aa0178bb6d9d35f205c309c78b7d9adfb2e82088cef78825fa9c2446",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow",
+          "aps-environment"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "เชื่อมต่อกล่องคันเร่งไฟฟ้าและฮาร์ดแวร์เสริมผ่าน Bluetooth BLE",
+          "NSLocationWhenInUseUsageDescription": "คำนวณความเร็ว GPS และสลับโหมด Geo-Preset แบบเรียลไทม์บนอุปกรณ์"
+        }
+      }
+    }
+  ],
+  "news": []
+}
